@@ -2,7 +2,7 @@
 
 ## Mahdi Mohebi Nia
 
-**Software Architect & Full-Stack Systems Engineer** · Kerman, Iran *(Remote-Ready)*
+**Software Architect & Full-Stack Systems Engineer** ·  *(Remote-Ready)*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio_(5_Locales)-mahdi--portfolio--cyan.vercel.app-0F172A?style=flat-square&logo=vercel&logoColor=F59E0B)](https://mahdi-portfolio-cyan.vercel.app/en)
 [![ATS Resume](https://img.shields.io/badge/Resume-ATS_PDF-1E293B?style=flat-square&logo=adobeacrobatreader&logoColor=F59E0B)](https://mahdi-portfolio-cyan.vercel.app/Mahdi_Mohebi_Nia_Resume_ATS.pdf)
