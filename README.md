@@ -55,4 +55,4 @@ I build multi-tenant backends, distributed commercial platforms, offline-first m
 ### Publication & Education
 
 - **Peer-Reviewed Paper — DSEA 2026 (Nov 2026):** *Hardware-in-the-Loop Sensing & Real-Time Diagnostics Architecture for Industrial Elevator Telemetry* — `ISC: 05260-86330` · `DOR: 20.1001.2.0526086330.1405.3.1.17.7`
-- **Education:** B.Sc. in Computer Engineering, Vali-e-Asr University of Rafsanjan
+- **Education:** B.Sc. in Computer Engineering,
